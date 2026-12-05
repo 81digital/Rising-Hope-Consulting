@@ -215,6 +215,20 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 @media (max-width:480px){.rh-creds{grid-template-columns:minmax(0,1fr)}}
 .rh-nw{white-space:nowrap}
 @media (max-width:600px){.rh-nw{white-space:normal}}
+
+.rh-menu-btn{display:none;align-items:center;justify-content:center;width:46px;height:46px;padding:0;background:transparent;border:1.5px solid rgba(242,239,233,.55);border-radius:6px;color:#F2EFE9;cursor:pointer}
+.rh-menu-btn:hover{border-color:#D98B3F;color:#D98B3F}
+.rh-menu-btn:focus-visible{outline:2px solid #D98B3F;outline-offset:3px}
+.rh-menu-btn .rh-x{display:none}
+.rh-menu-btn[aria-expanded="true"] .rh-bars{display:none}
+.rh-menu-btn[aria-expanded="true"] .rh-x{display:block}
+@media (max-width:900px){
+.rh-menu-btn{display:inline-flex}
+header .rh-nav{display:none !important;position:absolute;top:100%;left:0;right:0;z-index:50;margin-top:14px;flex-direction:column !important;align-items:stretch !important;flex-wrap:nowrap !important;gap:0 !important;padding:10px 24px 24px;background:#1B2A4A;border:1px solid rgba(242,239,233,.18);border-radius:10px;box-shadow:0 18px 40px rgba(0,0,0,.35);font-size:18px !important}
+header .rh-nav.is-open{display:flex !important}
+header .rh-nav a:not(.rh-btn){padding:16px 0;border-bottom:1px solid rgba(242,239,233,.12)}
+header .rh-nav a.rh-btn{margin-top:18px;align-self:stretch}
+}
 </style>
 
 </head>
@@ -231,7 +245,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
         <span style="margin-top: 6px; font-size: 10px; font-weight: 500; letter-spacing: 0.34em; color: #B8C0D0">CONSULTING</span>
       </span>
     </a>
-    <nav class="rh-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+    <button type="button" class="rh-menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><svg class="rh-bars" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="rh-x" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <nav id="main-nav" class="rh-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
       <a href="/">Home</a>
       <a href="/how-we-work">How We Work</a>
       <a href="/results">Results</a>
@@ -316,6 +331,14 @@ fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormD
 .then(function(x){if(x.ok){f.reset();s.textContent='Thank you! Your message has been sent. We will follow up personally.'}else{s.textContent=(x.j&&x.j.error)||'Sorry, something went wrong. Please try again.'}})
 .catch(function(){s.textContent='Network error. Please try again.'})
 .then(function(){b.disabled=false})})})();
+</script>
+<script>
+(function(){var b=document.querySelector('.rh-menu-btn'),n=document.getElementById('main-nav');if(!b||!n)return;
+function set(o){n.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Menu')}
+b.addEventListener('click',function(){set(!n.classList.contains('is-open'))});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('is-open')){set(false);b.focus()}});
+n.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
+window.addEventListener('resize',function(){if(window.innerWidth>900)set(false)});})();
 </script>
 </body>
 </html>

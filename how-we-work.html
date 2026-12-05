@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rising Hope Consulting — How We Work</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap">
+<style>
+body{margin:0;font-family:'Plus Jakarta Sans',system-ui,sans-serif;color:#1B2A4A;background:#121D35}
+a{color:#1B2A4A}a:hover{color:#3A4763}
+.rh-nav a{color:#F2EFE9;text-decoration:none}
+.rh-nav a:hover{color:#D98B3F}
+.rh-btn,.rh-nav a.rh-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 28px;border:none;border-radius:5px;box-sizing:border-box;font:inherit;font-size:16px;font-weight:700;line-height:1.2;color:#FFFFFF;text-decoration:none;cursor:pointer;transition:background-color .15s ease}
+.rh-btn svg{flex:none}
+.rh-btn-light{background:#1B2A4A}.rh-btn-light:hover,.rh-btn-light:active{background:#2A3D66;color:#FFFFFF}
+.rh-btn-dark,.rh-nav a.rh-btn-dark{background:#A86421}.rh-btn-dark:hover,.rh-nav a.rh-btn-dark:hover{background:#94571C;color:#FFFFFF}
+.rh-btn-light:focus-visible{outline:3px solid #1B2A4A;outline-offset:3px}
+.rh-btn-dark:focus-visible{outline:3px solid #F2EFE9;outline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #FFFFFF;outline-offset:2px;box-shadow:0 0 0 6px #1B2A4A}
+.rh-field{width:100%;box-sizing:border-box;padding:14px 16px;border:1.5px solid #6B7489;border-radius:5px;font:inherit;font-size:16px;color:#1B2A4A;background:#FFFFFF}
+.rh-hero-bg{background-color:#1B2A4A;background-image:url(/82ecdbaa3c1d636710ee7408054498e0.webp);background-size:cover;background-position:center;background-attachment:fixed;background-blend-mode:overlay}
+.rh-honey{background-image:url(/21444820ced77c56dee4fbf87218c9d0.svg);background-size:44px 76.2px;background-repeat:repeat}
+.rh-link-light{color:#F2EFE9}.rh-link-light:hover{color:#D98B3F}
+.rh-card{transition:transform .25s ease, box-shadow .25s ease}
+.rh-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(27,42,74,.12)}
+.rh-photo{background:#E8ECF3}
+.rh-play{transition:transform .2s ease}
+.rh-play:hover{transform:scale(1.08)}
+.rh-marquee{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.rh-track{display:flex;align-items:center;width:max-content;animation:rh-scroll 45s linear infinite}
+.rh-marquee:hover .rh-track{animation-play-state:paused}
+@keyframes rh-scroll{to{transform:translateX(-50%)}}
+.rh-ring{transform:rotate(-90deg);transform-origin:center}
+.rh-steps-line{position:absolute;left:28px;right:calc((100% - 80px) / 3 - 28px);top:28px;height:2px;background:#C9CFDA}
+.rh-pin{animation:rh-pink 1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rh-pink{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+.rh-pup{animation:rh-pupk 1.1s cubic-bezier(.2,.7,.2,1) .35s both}
+@keyframes rh-pupk{from{transform:translateY(40px);opacity:0}to{transform:translateY(0);opacity:1}}
+.rh-ringdraw{stroke-dashoffset:0;animation:rh-ringk 1.6s cubic-bezier(.2,.7,.2,1) .2s both}
+@keyframes rh-ringk{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.rh-arc{transform-box:view-box;transform-origin:250px 250px;animation:rh-arck 40s linear 1.6s infinite}
+@keyframes rh-arck{to{transform:rotate(360deg)}}
+.rh-layer{position:absolute;inset:0;transition:transform .4s cubic-bezier(.2,.7,.2,1);will-change:transform}
+.rh-b-pop{transform-box:fill-box;transform-origin:center bottom;animation:rh-bpop .6s cubic-bezier(.3,1.5,.5,1) both}
+@keyframes rh-bpop{from{transform:scale(0);opacity:0}to{transform:scale(1);opacity:1}}
+.rh-b-draw{stroke-dashoffset:0;animation:rh-bdraw .9s ease-out both}
+@keyframes rh-bdraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.rh-b-heart{transform-box:fill-box;transform-origin:center;animation:rh-bheart-in .7s cubic-bezier(.3,1.5,.5,1) 1.7s both, rh-bbeat 2.4s ease-in-out 2.6s infinite}
+@keyframes rh-bheart-in{from{transform:scale(0)}to{transform:scale(1)}}
+@keyframes rh-bbeat{0%,100%{transform:scale(1)}15%{transform:scale(1.12)}30%{transform:scale(.97)}45%{transform:scale(1.06)}}
+.rh-b-bubble{transform-box:fill-box;transform-origin:left bottom;opacity:0;animation:rh-bbub 5.4s ease-in-out infinite}
+@keyframes rh-bbub{0%{opacity:0;transform:scale(.6)}8%,40%{opacity:1;transform:scale(1)}50%,100%{opacity:0;transform:scale(.9)}}
+.rh-b-chip{animation:rh-bchip .5s ease-out both}
+@keyframes rh-bchip{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.rh-c-person{fill:#F2EFE9}
+.rh-c-in{animation:rh-bchip .5s ease-out both}
+.rh-c-dim{animation:rh-cdim .8s ease forwards}
+@keyframes rh-cdim{from{fill:#F2EFE9;opacity:1}to{fill:#5D6E92;opacity:.85}}
+.rh-c-batt{opacity:0;animation:rh-cfade .5s ease forwards}
+@keyframes rh-cfade{to{opacity:1}}
+.rh-c-walk{opacity:0;animation:rh-cwalk 5s ease-in-out 2.4s infinite}
+@keyframes rh-cwalk{0%{opacity:0;transform:translateX(0)}12%{opacity:1;transform:translateX(0)}70%{opacity:1;transform:translateX(140px)}82%,100%{opacity:0;transform:translateX(150px)}}
+.rh-c-fill{transform-box:fill-box;transform-origin:left center;animation:rh-cfill 5s ease-in-out 1.6s infinite both}
+@keyframes rh-cfill{0%{transform:scaleX(.04)}75%,100%{transform:scaleX(1)}}
+.rh-c2-card{animation:rh-bchip .6s ease-out both}
+.rh-c2-tag{transform-box:view-box;transform-origin:92px 6px;animation:rh-c2swing 2.8s ease-in-out 1s infinite}
+@keyframes rh-c2swing{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.rh-c2-line{stroke-dashoffset:0;animation:rh-c2draw 4.5s ease-out 1s infinite both}
+@keyframes rh-c2draw{0%{stroke-dashoffset:1}55%,100%{stroke-dashoffset:0}}
+.rh-c2-dot{opacity:0;animation:rh-c2dot 4.5s ease-out 1s infinite both}
+@keyframes rh-c2dot{0%,50%{opacity:0}56%,100%{opacity:1}}
+.rh-c2-bar{transform-box:fill-box;transform-origin:left center;animation:rh-c2bar 4.5s ease-out 1.2s infinite both}
+@keyframes rh-c2bar{0%{transform:scaleX(0)}45%,100%{transform:scaleX(.58)}}
+.rh-c2-pause{opacity:0;animation:rh-c2dot 4.5s ease-out 1.2s infinite both}
+.rh-c2-spin{transform-box:view-box;animation:rh-c2spin 1s linear infinite}
+@keyframes rh-c2spin{to{transform:rotate(360deg)}}
+.rh-f-head{transform-box:view-box;transform-origin:160px 256px;animation:rh-fnod 5s ease-in-out infinite}
+@keyframes rh-fnod{0%,12%{transform:rotate(0)}70%{transform:rotate(16deg) translateY(6px)}76%{transform:rotate(-2deg)}84%,100%{transform:rotate(0)}}
+.rh-f-eyes{transform-box:fill-box;transform-origin:center;animation:rh-feye 5s ease-in-out infinite}
+@keyframes rh-feye{0%,10%{transform:scaleY(1)}55%,72%{transform:scaleY(.12)}78%{transform:scaleY(1.1)}86%,100%{transform:scaleY(.6)}}
+.rh-f-body{transform-box:view-box;transform-origin:160px 372px;animation:rh-fslump 5s ease-in-out infinite}
+@keyframes rh-fslump{0%,12%{transform:scaleY(1)}70%{transform:scaleY(.97)}84%,100%{transform:scaleY(1)}}
+.rh-f-z{opacity:0;animation:rh-fz 3s ease-out infinite}
+@keyframes rh-fz{0%{opacity:0;transform:translate(0,8px)}25%{opacity:1}100%{opacity:0;transform:translate(14px,-22px)}}
+.rh-f-min{transform-box:view-box;transform-origin:318px 96px;animation:rh-fspin 3s linear infinite}
+.rh-f-hour{transform-box:view-box;transform-origin:318px 96px;animation:rh-fspin 36s linear infinite}
+@keyframes rh-fspin{to{transform:rotate(360deg)}}
+.rh-f-batt{animation:rh-fblink 1.4s steps(2,end) infinite}
+@keyframes rh-fblink{50%{opacity:0}}
+.rh-f-steam{opacity:0;animation:rh-fsteam 2.4s ease-out infinite}
+@keyframes rh-fsteam{0%{opacity:0;transform:translateY(6px)}40%{opacity:1}100%{opacity:0;transform:translateY(-14px)}}
+.rh-f-head2{transform-box:view-box;transform-origin:212px 252px;animation:rh-fnod2 5.5s ease-in-out infinite}
+@keyframes rh-fnod2{0%,14%{transform:rotate(0)}68%{transform:rotate(-7deg) translate(-3px,5px)}74%{transform:rotate(1.5deg)}82%,100%{transform:rotate(0)}}
+.rh-f-hand{transform-box:view-box;transform-origin:176px 244px;animation:rh-fhand 5.5s ease-in-out infinite}
+@keyframes rh-fhand{0%,14%{transform:translate(0,0)}68%{transform:translate(-3px,5px)}82%,100%{transform:translate(0,0)}}
+.rh-f-lid{transform-box:fill-box;transform-origin:center top;animation:rh-flid 5.5s ease-in-out infinite}
+@keyframes rh-flid{0%,12%{transform:scaleY(.9)}55%,70%{transform:scaleY(2.1)}76%{transform:scaleY(.4)}86%,100%{transform:scaleY(.9)}}
+.rh-f-lid2{transform-box:fill-box;transform-origin:center;animation:rh-flid2 5.5s ease-in-out infinite}
+@keyframes rh-flid2{0%,12%{transform:translateY(0)}55%,70%{transform:translateY(4px)}76%{transform:translateY(-1px)}86%,100%{transform:translateY(0)}}
+.rh-f-breath{transform-box:view-box;transform-origin:220px 346px;animation:rh-fbreath 5.5s ease-in-out infinite}
+@keyframes rh-fbreath{0%,100%{transform:scale(1,1)}68%{transform:scale(1.01,.975)}}
+.rh-f-min2{transform-box:view-box;transform-origin:396px 82px;animation:rh-fspin 8s linear infinite}
+.rh-f-hour2{transform-box:view-box;transform-origin:396px 82px;animation:rh-fspin 96s linear infinite}
+.rh-f-sec{transform-box:view-box;transform-origin:396px 82px;animation:rh-fspin 1.4s steps(12) infinite}
+.rh-f-star{animation:rh-ftw 2.4s ease-in-out infinite}
+@keyframes rh-ftw{50%{opacity:.25}}
+.rh-f-glow{animation:rh-fglow 4s ease-in-out infinite}
+@keyframes rh-fglow{50%{opacity:.7}}
+.rh-f-steam2{opacity:0;animation:rh-fsteam 2.8s ease-out infinite}
+.rh-m-nod{transform-box:view-box;animation:rh-mnod 3.2s ease-in-out infinite}
+@keyframes rh-mnod{0%,40%,100%{transform:rotate(0)}55%{transform:rotate(-4deg)}70%{transform:rotate(1deg)}}
+.rh-m-blink{transform-box:fill-box;transform-origin:center;animation:rh-mblink 4.2s ease-in-out infinite}
+@keyframes rh-mblink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.1)}}
+.rh-m-write{animation:rh-mwrite 1.2s ease-in-out infinite}
+@keyframes rh-mwrite{0%,100%{transform:translate(0,0)}25%{transform:translate(-4px,1px)}50%{transform:translate(-8px,0)}75%{transform:translate(-4px,-1px)}}
+.rh-m-point{transform-box:view-box;animation:rh-mpoint 3s ease-in-out infinite}
+@keyframes rh-mpoint{0%,100%{transform:rotate(0)}50%{transform:rotate(7deg)}}
+.rh-m-bar{transform-box:fill-box;transform-origin:center bottom;animation:rh-mbar 4s ease-out infinite both}
+@keyframes rh-mbar{0%{transform:scaleY(0)}30%,100%{transform:scaleY(1)}}
+@supports (animation-timeline: view()){
+.rh-reveal{animation:rh-up linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
+}
+@keyframes rh-up{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){
+.rh-reveal,.rh-pin,.rh-pup,.rh-ringdraw,.rh-arc,.rh-b-pop,.rh-b-draw,.rh-b-heart,.rh-b-chip,.rh-c-in,.rh-c-fill,.rh-c2-card,.rh-c2-tag,.rh-c2-line,.rh-c2-spin,.rh-f-head,.rh-f-body,.rh-f-min,.rh-f-hour,.rh-f-batt,.rh-f-head2,.rh-f-hand,.rh-f-breath,.rh-f-min2,.rh-f-hour2,.rh-f-sec,.rh-f-star,.rh-f-glow,.rh-f-lid2,.rh-m-nod,.rh-m-blink,.rh-m-write,.rh-m-point,.rh-m-bar{animation:none !important}
+.rh-f-lid{animation:none !important;transform:scaleY(1.6)}
+.rh-f-steam2{animation:none !important;opacity:.7}
+.rh-f-eyes{animation:none !important;transform:scaleY(.35)}
+.rh-f-z,.rh-f-steam{animation:none !important;opacity:.8}
+.rh-c2-dot,.rh-c2-pause{animation:none !important;opacity:1}
+.rh-c2-bar{animation:none !important;transform:scaleX(.58)}
+.rh-c-dim{animation:none !important;fill:#5D6E92;opacity:.85}
+.rh-c-batt{animation:none !important;opacity:1}
+.rh-c-walk{animation:none !important;opacity:1;transform:translateX(70px)}
+.rh-b-bubble{animation:none !important;opacity:1}
+.rh-track{animation:none !important;flex-wrap:wrap;justify-content:center;width:auto}
+.rh-dup{display:none !important}
+.rh-layer,.rh-card,.rh-btn,.rh-play{transition:none !important}
+}
+@media (max-width: 1024px){
+.rh-hero{width:100% !important;height:auto !important;min-height:0 !important;max-height:none !important}
+.rh-hero-row{flex-direction:column !important;align-items:stretch !important;gap:56px !important}
+.rh-hero-text{flex:0 0 auto !important;width:100%}
+.rh-illus-col{align-self:center}
+.rh-hero-photo{width:min(400px,78vw) !important;margin-top:40px !important}
+.rh-hero-row > div{flex:0 0 auto !important;max-width:none !important}
+.rh-grid4{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+@media (max-width: 1100px){
+.rh-stack-lg{grid-template-columns:minmax(0,1fr) !important;gap:48px !important}
+.rh-about-photo{min-height:0 !important;aspect-ratio:1 / 1;max-width:520px;width:100%}
+}
+@media (max-width: 600px){
+.rh-2x2{grid-template-columns:minmax(0,1fr) !important}
+}
+@media (max-width: 900px){
+.rh-grid4,.rh-grid3,.rh-grid2,.rh-grid6{grid-template-columns:minmax(0,1fr) !important}
+.rh-diagram{grid-template-columns:minmax(0,1fr) !important}
+.rh-merge{transform:rotate(90deg);justify-self:center;width:72px !important;height:72px !important}
+.rh-steps-line{display:none}
+.rh-hero-h1{font-size:40px !important}
+.rh-stat-num{font-size:48px !important}
+.rh-h2{font-size:32px !important}
+.rh-quote{font-size:24px !important}
+}
+@media (min-width: 901px) and (max-width: 1200px){
+.rh-grid6{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+}
+.rh-about-photo{position:relative;min-height:580px;border-radius:5px;overflow:hidden}.rh-about-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;display:block}
+.rh-fill{position:relative;min-height:320px}.rh-fill img{position:absolute;inset:0;height:100%;aspect-ratio:auto !important}
+@media (max-width:900px){.rh-fill{min-height:0}.rh-fill img{position:static;height:auto;aspect-ratio:3 / 2 !important}}
+.rh-acc-list{border-top:1px solid #CDD1D9}
+.rh-acc{border-bottom:1px solid #CDD1D9}
+.rh-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:24px;padding:24px 4px;border-radius:5px}
+.rh-acc summary::-webkit-details-marker{display:none}
+.rh-acc summary:focus-visible{outline:3px solid #1B2A4A;outline-offset:2px}
+.rh-acc-num{flex:none;width:44px;font-size:19px;font-weight:800;letter-spacing:.04em;color:#5A6478;font-variant-numeric:tabular-nums}
+.rh-acc-title{flex:1;font-size:19px;line-height:1.5;font-weight:700;letter-spacing:normal;color:#1B2A4A}
+.rh-acc-btn{flex:none;width:32px;height:32px;display:inline-flex;align-items:center;justify-content:center;transition:transform .3s ease}
+.rh-acc[open] .rh-acc-btn{transform:rotate(90deg)}
+.rh-acc-body{display:flex;gap:20px;align-items:center;padding:0 56px 32px 72px}
+@supports (interpolate-size:allow-keywords){.rh-acc{interpolate-size:allow-keywords}.rh-acc::details-content{height:0;overflow:clip;transition:height .35s ease,content-visibility .35s allow-discrete}.rh-acc[open]::details-content{height:auto}}
+@media (max-width:1200px){.rh-acc-wrap{grid-template-columns:minmax(0,1fr) !important;gap:40px !important}.rh-acc-intro p{max-width:640px !important}.rh-acc-body{padding-right:48px}}
+@media (max-width:600px){.rh-acc summary{gap:14px;padding:22px 0}.rh-acc-num{width:30px;font-size:16px}.rh-acc-body{padding:0 0 24px 44px;align-items:flex-start}}
+@media (prefers-reduced-motion:reduce){.rh-acc-btn{transition:none}.rh-acc::details-content{transition:none !important}}
+.rh-bento{margin-top:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rh-svc-feat{grid-column:1 / span 2;position:relative;min-height:0;border-radius:5px;overflow:hidden;background:#1B2A4A;display:flex;flex-direction:column;justify-content:flex-start;gap:28px}
+.rh-svc-feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.rh-svc-feat:hover img{transform:scale(1.04)}
+.rh-svc-feat-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,42,74,.93) 0%,rgba(27,42,74,.8) 32%,rgba(27,42,74,.3) 70%,rgba(27,42,74,.15) 100%)}
+.rh-svc-feat-head{position:relative;padding:36px 36px 0}
+.rh-svc-feat-body{position:relative;margin:0 20px 20px;padding:32px;border-radius:5px;background:#F1F2F4;display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.rh-svc-feat-body h3{margin:0;font-size:32px;line-height:1.15;font-weight:800;color:#1B2A4A}
+.rh-svc-feat-body p{margin:0;font-size:17px;line-height:1.6;color:#3A4763;max-width:440px}
+.rh-svc-chip{display:inline-flex;padding:6px 12px;border-radius:5px;border:1.5px solid #D98B3F;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#D98B3F;background:#1B2A4A}
+.rh-svc{position:relative;min-height:300px;padding:28px;border-radius:5px;background:transparent;border:1.5px solid #1B2A4A;display:flex;flex-direction:column;justify-content:flex-start;gap:28px}
+.rh-svc-wide{grid-column:2 / span 2;flex-direction:row;align-items:center}
+.rh-svc-wide .rh-svc-top{flex-direction:column-reverse;align-items:flex-start;gap:0}
+.rh-svc-wide .rh-svc-num{display:none}
+.rh-svc-top{display:flex;align-items:flex-start;justify-content:space-between}
+.rh-svc-num{font-size:15px;font-weight:800;letter-spacing:.08em;color:#5A6478}
+.rh-svc-text{display:flex;flex-direction:column;gap:10px}
+.rh-svc-tag{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#5A6478}
+.rh-svc h3{margin:0;font-size:24px;line-height:1.2;font-weight:600;color:#1B2A4A}
+.rh-svc p{margin:0;font-size:17px;line-height:1.6;color:#3A4763}
+@media (max-width:1100px){.rh-bento{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.rh-svc-feat{grid-row:auto;grid-column:1 / span 2;min-height:380px}.rh-svc-wide{grid-column:1 / span 2}}
+@media (max-width:760px){.rh-bento{grid-template-columns:minmax(0,1fr)}.rh-svc{min-height:0}.rh-svc-feat{min-height:340px}.rh-svc-feat,.rh-svc-wide{grid-column:auto}.rh-svc-feat-body{margin:0 16px 16px;padding:24px}.rh-svc-feat-head{padding:28px 28px 0}.rh-svc-wide{flex-direction:column;align-items:stretch}.rh-svc-wide .rh-svc-top{flex-direction:row}}
+@media (prefers-reduced-motion:reduce){.rh-svc-feat img{transition:none}.rh-svc-feat:hover img{transform:none}}
+.rh-creds{padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 32px}
+.rh-cred{display:flex;flex-direction:column;gap:2px;padding-top:16px;border-top:2px solid #1B2A4A}
+.rh-cred-v{font-size:15px;line-height:1.5;font-weight:600;color:#1B2A4A}
+.rh-cred-l{font-size:15px;line-height:1.5;color:#3A4763}
+@media (max-width:480px){.rh-creds{grid-template-columns:minmax(0,1fr)}}
+.rh-nw{white-space:nowrap}
+@media (max-width:600px){.rh-nw{white-space:normal}}
+</style>
+
+</head>
+<body>
+
+
+<main style="width: 100%; font-family: 'Plus Jakarta Sans', system-ui, sans-serif; color: #1B2A4A">
+<div style="background: #1B2A4A; padding-bottom: 32px">
+  <header style="position: relative; width: 80%; margin: 0 auto; padding-top: 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+    <a href="/" aria-label="Rising Hope Consulting, home" style="display: flex; align-items: center; gap: 14px; text-decoration: none; color: #F2EFE9">
+      <svg aria-hidden="true" width="46" height="46" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20.5" fill="none" stroke="#F2EFE9" stroke-width="2.5" vector-effect="non-scaling-stroke"></circle><path d="M22 34.8V9.2M13.9 17.3L22 9.2l8.1 8.1" fill="none" stroke="#D98B3F" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <span style="display: flex; flex-direction: column; line-height: 1">
+        <span style="font-family: 'Noto Serif', Georgia, serif; font-size: 24px; font-weight: 400; color: #F2EFE9">Rising Hope</span>
+        <span style="margin-top: 6px; font-size: 10px; font-weight: 500; letter-spacing: 0.34em; color: #B8C0D0">CONSULTING</span>
+      </span>
+    </a>
+    <nav class="rh-nav" aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 32px; font-size: 15px; font-weight: 500">
+      <a href="/">Home</a>
+      <a href="/how-we-work" aria-current="page" style="color: #D98B3F">How We Work</a>
+      <a href="/results">Results</a>
+      <a href="/about">About</a>
+      <a class="rh-btn rh-btn-dark" href="/book-a-call">Book a Call<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </nav>
+  </header>
+</div>
+<section aria-labelledby="frame-h" style="background: #FFFFFF">
+  <div class="rh-reveal">
+    <div class="rh-grid2" style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0; align-items: stretch">
+      <div style="padding: 80px 64px 100px 10vw; box-sizing: border-box">
+        <h1 id="page-h1" style="margin: 0 0 56px; font-size: 14px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3A4763">How we work</h1>
+        <h2 id="frame-h" class="rh-h2" style="margin: 0; font-size: 44px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #1B2A4A">Train leaders and staff in parallel.</h2>
+        <p style="margin: 18px 0 0; padding-right: 50px; font-size: 19px; line-height: 1.6; color: #3A4763">Each group builds the skills its role needs. Both leave with the same language, so best practices stop being a memo and become how you work.</p>
+      </div>
+      <div class="rh-fill"><img class="rh-photo" src="/1a44b78a04689de482f64313e2fa1193.webp" alt="Team leads standing at a project board while staff at the table join the conversation" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 0"></div>
+    </div>
+  </div>
+</section>
+<section id="process" aria-labelledby="proc-h" style="background: #F1F2F4">
+  <div class="rh-reveal" style="width: 80%; margin: 0 auto; padding: 100px 0; box-sizing: border-box">
+    <div class="rh-grid2 rh-acc-wrap" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 60%); gap: 64px; align-items: start">
+      <div class="rh-acc-intro">
+        <p style="margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #3A4763">The process</p>
+        <h2 id="proc-h" class="rh-h2" style="margin: 0; font-size: 44px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #1B2A4A">What working together looks like</h2>
+        <p style="margin: 18px 0 0; max-width: 440px; font-size: 19px; line-height: 1.6; color: #3A4763">Six steps from first conversation to lasting change. Open any step to see what happens.</p>
+      </div>
+      <div class="rh-acc-list"><details class="rh-acc" open>
+          <summary>
+            <span class="rh-acc-num" aria-hidden="true">01</span>
+            <span class="rh-acc-title">Listen first to understand your team</span>
+            <span class="rh-acc-btn" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></span>
+          </summary>
+          <div class="rh-acc-body">
+            <p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #3A4763">Every engagement starts with confidential interviews with leaders and a cross-section of staff. We learn how communication really flows, where trust breaks down and what your people need to do their best work. Because responses stay confidential, people speak openly, and that candor shapes everything that follows.</p>
+          </div>
+        </details><details class="rh-acc">
+          <summary>
+            <span class="rh-acc-num" aria-hidden="true">02</span>
+            <span class="rh-acc-title">Build a program around your organization</span>
+            <span class="rh-acc-btn" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></span>
+          </summary>
+          <div class="rh-acc-body">
+            <p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #3A4763">We turn what we hear into content written around your people, mission and goals. The examples, scenarios and language come from your workplace, not a generic playbook, so the material feels familiar from the first session and applies the moment people return to their desks.</p>
+          </div>
+        </details><details class="rh-acc">
+          <summary>
+            <span class="rh-acc-num" aria-hidden="true">03</span>
+            <span class="rh-acc-title">Train leaders and staff in parallel</span>
+            <span class="rh-acc-btn" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></span>
+          </summary>
+          <div class="rh-acc-body">
+            <p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #3A4763">Leaders and staff build the same skill from both sides. Leaders learn to set clear expectations and guide the conversation. Staff learn to speak up, share feedback and take ownership. Both groups leave with a shared language, so expectations stop getting lost between the two.</p>
+          </div>
+        </details><details class="rh-acc">
+          <summary>
+            <span class="rh-acc-num" aria-hidden="true">04</span>
+            <span class="rh-acc-title">Practice new skills together in Impact Labs</span>
+            <span class="rh-acc-btn" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></span>
+          </summary>
+          <div class="rh-acc-body">
+            <p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #3A4763">Impact Labs turn ideas into practice. Live polling, small-group breakouts and real workplace scenarios give every participant a voice and a safe place to try new skills. When it serves the work, leaders and staff practice together in one room.</p>
+          </div>
+        </details><details class="rh-acc">
+          <summary>
+            <span class="rh-acc-num" aria-hidden="true">05</span>
+            <span class="rh-acc-title">Leave with tools your team can use the same day</span>
+            <span class="rh-acc-btn" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></span>
+          </summary>
+          <div class="rh-acc-body">
+            <p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #3A4763">Every session ends with practical tools your team can use the same day, such as conversation guides and simple frameworks built for real workloads. Small, repeatable habits make new skills part of everyday work instead of something saved for the next training.</p>
+          </div>
+        </details><details class="rh-acc">
+          <summary>
+            <span class="rh-acc-num" aria-hidden="true">06</span>
+            <span class="rh-acc-title">Make the change last with HR and People Ops</span>
+            <span class="rh-acc-btn" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1B2A4A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"></path></svg></span>
+          </summary>
+          <div class="rh-acc-body">
+            <p style="margin: 0; max-width: 640px; font-size: 19px; line-height: 1.6; color: #3A4763">We partner with HR and People Ops to build the work into onboarding, reviews and everyday routines. Ongoing check-ins keep momentum going long after the first session, which is why most clients stay with us for years, not a single event.</p>
+          </div>
+        </details></div>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="ways-h" style="background: #FFFFFF">
+  <div class="rh-reveal" style="width: 80%; margin: 0 auto; padding: 100px 0; box-sizing: border-box">
+    <div class="rh-bento">
+      <article class="rh-svc-feat">
+          <svg aria-hidden="true" viewBox="0 0 400 400" style="position: absolute; right: -230px; bottom: -250px; width: 520px; height: 520px; pointer-events: none">
+            <circle cx="200" cy="200" r="198" fill="none" stroke="#D98B3F" stroke-opacity="0.5" stroke-width="1.5"></circle>
+            <circle cx="200" cy="200" r="150" fill="none" stroke="#D98B3F" stroke-opacity="0.8" stroke-width="1.5"></circle>
+          </svg>
+          <div class="rh-svc-feat-head">
+            <p style="margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: #D98B3F">Services</p>
+            <h2 id="ways-h" class="rh-h2" style="margin: 0; font-size: 44px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #FFFFFF">Ways to work together</h2>
+            <p style="margin: 18px 0 0; max-width: 460px; font-size: 19px; line-height: 1.6; color: #D6DBE6">Start with one, or combine them into a program built around your team.</p>
+          </div>
+        </article>
+      <article class="rh-svc">
+          <div class="rh-svc-top"><span style="flex: none; width: 52px; height: 52px; box-sizing: border-box; border-radius: 50%; border: 2px solid #1B2A4A; display: inline-flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#D98B3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"></path><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8"></path><path d="M18 14.8c1.9.7 3.1 2.5 3.5 5.2"></path></svg></span></div>
+          <div class="rh-svc-text">
+            <span class="rh-svc-tag">Signature program</span>
+            <h3>Impact Labs</h3>
+            <p>Interactive workshops on communication, collaboration and performance, with live polling and breakouts so every voice is heard.</p>
+          </div>
+        </article>
+      <article class="rh-svc">
+          <div class="rh-svc-top"><span style="flex: none; width: 52px; height: 52px; box-sizing: border-box; border-radius: 50%; border: 2px solid #1B2A4A; display: inline-flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#D98B3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0"></path><path d="M12 18v4"></path></svg></span></div>
+          <div class="rh-svc-text">
+            <span class="rh-svc-tag">Conferences · All‑hands</span>
+            <h3>Speaking Engagements</h3>
+            <p>Custom keynotes with stories and insights that move a room to action.</p>
+          </div>
+        </article>
+      <article class="rh-svc">
+          <div class="rh-svc-top"><span style="flex: none; width: 52px; height: 52px; box-sizing: border-box; border-radius: 50%; border: 2px solid #1B2A4A; display: inline-flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#D98B3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5l-2 5-5 2 2-5z"></path></svg></span></div>
+          <div class="rh-svc-text">
+            <span class="rh-svc-tag">Strategy · Culture</span>
+            <h3>Consulting</h3>
+            <p>A clear roadmap for lasting culture change, on your timeline.</p>
+          </div>
+        </article>
+      <article class="rh-svc">
+          <div class="rh-svc-top"><span style="flex: none; width: 52px; height: 52px; box-sizing: border-box; border-radius: 50%; border: 2px solid #1B2A4A; display: inline-flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="#D98B3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"></circle><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5 2 0 3.7.8 4.9 2.1"></path><path d="M15 18l2 2 4-4"></path></svg></span></div>
+          <div class="rh-svc-text">
+            <span class="rh-svc-tag">One-on-one · Leaders</span>
+            <h3>Executive Coaching</h3>
+            <p>One-on-one coaching for the conversations that shape daily culture.</p>
+          </div>
+        </article>
+    </div>
+  </div>
+</section>
+<section aria-labelledby="cta2-h" style="background: #F1F2F4">
+  <div class="rh-reveal" style="width: 80%; margin: 0 auto; padding: 100px 0; box-sizing: border-box">
+    <div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 22px">
+      <svg aria-hidden="true" width="56" height="56" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20.5" fill="none" stroke="#1B2A4A" stroke-width="2.5" vector-effect="non-scaling-stroke"></circle><path d="M22 34.8V9.2M13.9 17.3L22 9.2l8.1 8.1" fill="none" stroke="#D98B3F" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <h2 id="cta2-h" class="rh-h2" style="margin: 0; font-size: 44px; line-height: 1.12; font-weight: 800; letter-spacing: -0.02em; color: #1B2A4A; max-width: 760px">Aligned teams lose fewer people and lead lighter.</h2>
+      <p style="margin: 0; max-width: 560px; font-size: 19px; line-height: 1.6; color: #3A4763">When leaders and staff are on the same page, turnover drops and productivity rises.</p>
+      <a class="rh-btn rh-btn-light" href="/book-a-call">Book a Call<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer style="background: #121D35; color: #D6DBE6">
+  <div style="width: 80%; margin: 0 auto; padding: 100px 0; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 48px">
+    <div style="display: flex; flex-direction: column; gap: 14px; max-width: 420px">
+      <span role="img" aria-label="Rising Hope Consulting" style="display: flex; align-items: center; gap: 14px; margin-bottom: 6px">
+        <svg aria-hidden="true" width="52" height="52" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20.5" fill="none" stroke="#F2EFE9" stroke-width="2.5" vector-effect="non-scaling-stroke"></circle><path d="M22 34.8V9.2M13.9 17.3L22 9.2l8.1 8.1" fill="none" stroke="#D98B3F" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+        <span aria-hidden="true" style="display: flex; flex-direction: column; line-height: 1">
+          <span style="font-family: 'Noto Serif', Georgia, serif; font-size: 26px; color: #F2EFE9">Rising Hope</span>
+          <span style="margin-top: 6px; font-size: 10px; font-weight: 500; letter-spacing: 0.34em; color: #B8C0D0">CONSULTING</span>
+        </span>
+      </span>
+      <span style="font-size: 16px; line-height: 1.6">Leadership development and organizational culture</span>
+      <span style="font-size: 15px; color: #B8C0D0">Tucker, Georgia · Serving organizations nationwide</span>
+    </div>
+    <nav class="rh-nav" aria-label="Footer" style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+      <a href="/">Home</a>
+      <a href="/how-we-work" aria-current="page">How We Work</a>
+      <a href="/results">Results</a>
+      <a href="/about">About</a>
+    </nav>
+    <div class="rh-nav" style="display: flex; flex-direction: column; gap: 12px; font-size: 15px">
+      <a href="mailto:cliff@risinghopeconsulting.com">cliff@risinghopeconsulting.com</a>
+      <a href="https://www.linkedin.com/in/cliff-gates-161298159/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a class="rh-btn rh-btn-dark" href="/book-a-call" style="margin-top: 8px; align-self: flex-start">Book a Call<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </div>
+  </div>
+</footer>
+</main>
+
+</body>
+</html>
